@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">Dashboard</div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search Your Task Here">
+      <i class="fas fa-search search-icon"></i>
+      </div>
+      
+    
+
+    <div class="nav-icon">
+      <div class="icon-with-text">
+     <i class="fas fa-bell"></i>
+        <div class="icon-text">
+          <span class="line1">Tuesday</span><br>
+          <span class="line2">30/10/2025</span>
+        </div>
+      </div>
+    </div>
+    
+  </nav>
+    <aside class="sidebar">
+    <ul>
+      <li class="active"><i class="fas fa-home"></i><span>Dashboard</span></li>
+      <li><i class="fas fa-tasks"></i><span>Important Task</span></li>
+      <li><i class="fa-solid fa-circle-check"></i><span>My Task</span></li>
+      <li><i class="fa-solid fa-file-lines"></i><span>Task Categories</span></li>
+      <li><i class="fas fa-users"></i><span>Team</span></li>
+      <li><i class="fa-solid fa-gear"></i>
+<span>Settings</span></li>
+      <li><i class="fas fa-sign-out-alt"></i><span>Logout</span></li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <h1>Welcome back, Arzoo &#128075;</h1>
+    <div class="two-columns">
+      <div class="column">
+  <div class="card todo-card">
+    <div class="todo-header">
+      <div class="title">
+        <i class="fas fa-list-check"></i>
+        <h2>To-Do List</h2>
+      </div>
+      <button class="add-task-btn"><i class="fas fa-plus"></i> Add New</button>
+    </div>
+    <div class="todo-date">
+      <span class="date" style="color: black;">30 Oct</span>
+      <span class="dot">•</span>
+      <span class="today">Today</span>
+    </div>
+
+    <div class="todo-rows">
+      <div class="todo-row">
+        
+        <div class="highlight-section">
+  <i class="fas fa-ellipsis-v menu-icon"></i>
+  <div class="highlight-content">
+    
+    <div class="highlight-text">
+      <h3>Attend Harshini's Birthday Party</h3>
+      
+      <p>
+        Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements).....
+      </p>
+      
+    </div>
+
+    <div class="highlight-image">
+      <img src="istockphoto-2162398389-1024x1024.jpg" alt="Meeting Preview" height="96px" style="border-radius: 12px;">
+    </div>
+    
+  </div>
+  <div class="Priority">
+      <span style="color: #FF6767; ">Priority : 
+        <a style="color: black;">Moderate</a>
+      </span>
+      
+      <span style="color: #FF6767;">Status : 
+        <a style="color: red;">Not Started</a>
+      </span>
+    </div>
+</div>
+      </div>
+      <div class="todo-row">
+        <div class="highlight-section">
+  <i class="fas fa-ellipsis-v menu-icon"></i>
+  <div class="highlight-content">
+    
+    <div class="highlight-text">
+      <h3>Attend Harshini's Birthday Party</h3>
+      
+      <p>
+        Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements).....
+      </p>
+      
+    </div>
+
+    <div class="highlight-image">
+      <img src="istockphoto-2162398389-1024x1024.jpg" alt="Meeting Preview" height="96px" style="border-radius: 12px;">
+    </div>
+    
+  </div>
+  <div class="Priority">
+      <span style="color: #FF6767; ">Priority : 
+        <a style="color: black;">Moderate</a>
+      </span>
+      
+      <span style="color: #FF6767;">Status : 
+        <a style="color: red;">Not Started</a>
+      </span>
+    </div>
+</div>
+      </div>
+      <div class="todo-row">
+        <div class="highlight-section">
+  <i class="fas fa-ellipsis-v menu-icon"></i>
+  <div class="highlight-content">
+    
+    <div class="highlight-text">
+      <h3>Attend Harshini's Birthday Party</h3>
+      
+      <p>
+        Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements).....
+      </p>
+      
+    </div>
+
+    <div class="highlight-image">
+      <img src="istockphoto-2162398389-1024x1024.jpg" alt="Meeting Preview" height="96px" style="border-radius: 12px;">
+    </div>
+    
+  </div>
+  <div class="Priority">
+      <span style="color: #FF6767; ">Priority : 
+        <a style="color: black;">Moderate</a></span>
+      
+      <span style="color: #FF6767;">Status : 
+        <a style="color: rgb(83, 123, 255);">In progress</a></span>
+    </div>
+</div>
+      </div>
+    </div>
+  </div>
+  
+      </div>
+<div class="column">
+        <div class="card">
+<div class="card task-status-card">
+  <div class="task-status-header">
+    <h2>Task Status</h2>
+    <i class="fas fa-ellipsis-v menu-icon"></i>
+  </div>
+
+  <div class="task-status-charts">
+    <!-- In Progress -->
+    <div class="status-chart">
+      <div class="circle" style="--percent:65; --color:#f1c40f;">
+        <div class="inner-circle">65%</div>
+      </div>
+      <div class="status">
+      <div class="status-label-circle" style="background-color: #f1c40f;"></div>
+      <p class="status-label">In Progress</p>
+      </div>
+    </div>
+
+    <!-- Completed -->
+    <div class="status-chart">
+      <div class="circle" style="--percent:85; --color:#2ecc71;">
+        <div class="inner-circle">85%</div>
+      </div>
+      <div class="status">
+      <div class="status-label-circle" style="background-color: #2ecc71;"></div>
+      <p class="status-label">Completed</p>
+    </div>
+    </div>
+
+    <!-- Not Started -->
+    <div class="status-chart">
+      <div class="circle" style="--percent:20; --color:#e74c3c;">
+        <div class="inner-circle">20%</div>
+      </div>
+      <div class="status">
+        <div class="status-label-circle" style="background-color: #e74c3c;"></div>
+      <p class="status-label">Not Started</p>
+      </div>
+    </div>
+  </div>
+</div>
+  <div class="card todo-card" style="margin-top: 20px;">
+    <div class="todo-header">
+      <div class="title">
+        <i class="fas fa-list-check"></i>
+        <h2>Completed Task</h2>
+      </div>
+    </div>
+    
+
+    <div class="todo-rows">
+      <div class="todo-row">
+        
+        <div class="highlight-section">
+  
+  <div class="highlight-content" style="margin-top: 0;">
+    
+    <div class="highlight-text">
+      <h3>Attend Harshini's Birthday Party</h3>
+      
+      <p>
+        Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements).....
+      </p>
+      
+    </div>
+
+    <div class="highlight-image">
+      <img src="istockphoto-2162398389-1024x1024.jpg" alt="Meeting Preview" height="96px" style="border-radius: 12px;">
+    </div>
+    
+  </div>
+  <div class="Priority">
+      
+      
+      <span style="color: #FF6767;">Status : 
+        <a style="color: green;">Completed</a>
+      </span>
+      <span style="color: #797979;">Completed 2 days ago. </span>
+    </div>
+</div>
+      </div>
+      <div class="todo-row">
+        <div class="highlight-section">
+  
+  <div class="highlight-content" style="margin-top: 0;">
+    
+    <div class="highlight-text">
+      <h3>Attend Harshini's Birthday Party</h3>
+      
+      <p>
+        Buy gifts on the way and pick up cake from the bakery. (6 PM | Fresh Elements).....
+      </p>
+      
+    </div>
+
+    <div class="highlight-image">
+      <img src="istockphoto-2162398389-1024x1024.jpg" alt="Meeting Preview" height="96px" style="border-radius: 12px;">
+    </div>
+    
+  </div>
+  <div class="Priority">
+      
+      
+      <span style="color: #FF6767;">Status : 
+        <a style="color: green;">Completed</a>
+      </span>
+      <span style="color: #797979;">Completed 3 days ago. </span>
+    </div>
+</div>
+      </div>
+      
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+</div>
+      
+    </div>
+  </main>
+</body>
+</html>
